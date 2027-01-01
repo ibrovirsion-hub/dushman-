@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "armorview",
+  "version": "1.0.0",
+  "name": "Armor View",
+  "environment": "client",
+  "entrypoints": { "client": ["uz.armorview.ArmorView"] },
+  "depends": { "minecraft": "1.16.5", "fabric": "*" }
+}
